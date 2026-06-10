@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "223560237351",
+    "project_id": "parchemos-app-3f3b7",
+    "storage_bucket": "parchemos-app-3f3b7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223560237351:android:e380008e8284dd75136902",
+        "android_client_info": {
+          "package_name": "com.digideapps.parchemos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "223560237351-ffbv4fc7svmqi02vmtjnhlrgd0dg68im.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.digideapps.parchemos",
+            "certificate_hash": "4219042bab38109deadaf38e7300b2110065619d"
+          }
+        },
+        {
+          "client_id": "223560237351-gct84m5de5upfkm8b0dqdl5e100s1bvq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.digideapps.parchemos",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "223560237351-e3qavthik15ictrh9iu1i13ri6pr1shk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0OexUMW2TDJMzCCh96fLiUjqFmf3i-vg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "223560237351-e3qavthik15ictrh9iu1i13ri6pr1shk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "223560237351-r2pffefqhsk0dl78v3430obk12pfoq8e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.digideapps.parchemos"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
